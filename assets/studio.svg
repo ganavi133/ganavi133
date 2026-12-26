@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="216" viewBox="0 0 310 216"><rect x=".5" y=".5" width="309" height="215" rx="14" fill="#101924" stroke="#293546"/><style>@media(prefers-reduced-motion:no-preference){.trail{animation:draw 6s ease-in-out infinite;stroke-dasharray:160}@keyframes draw{0%{stroke-dashoffset:160}55%,100%{stroke-dashoffset:0}}}</style>
+<defs><pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#304056"/></pattern></defs>
+<rect x="8" y="8" width="294" height="200" fill="url(#grid)"/>
+<circle cx="123" cy="113" r="83" fill="#1b3144"/>
+<rect x="176" y="26" width="109" height="82" rx="9" fill="#142436" stroke="#40516a"/>
+<path d="M177 43H284" stroke="#40516a"/>
+<circle cx="187" cy="35" r="3" fill="#ff736b"/><circle cx="197" cy="35" r="3" fill="#ffbf78"/><circle cx="207" cy="35" r="3" fill="#53dfc0"/>
+<path class="trail" d="M190 90Q221 31 229 69T270 56" fill="none" stroke="#53dfc0" stroke-width="4" stroke-linecap="round"/>
+<path d="M267 53l4 16 4-6 7-2Z" fill="#fff"/>
+<path d="M61 154C39 130 73 113 71 79C69 20 148 15 155 72Q155 112 171 124L162 165Z" fill="#090f1e" stroke="#415575"/>
+<path d="M54 185Q56 125 100 121L127 119Q165 122 182 185" fill="#f56159"/>
+<path d="M99 101L97 123Q122 148 129 121L127 99" fill="#bc654b"/>
+<path d="M90 82Q115 78 125 53Q130 69 146 71V90C146 126 102 124 95 99C80 103 78 79 90 82" fill="#efa078"/>
+<path d="M108 80q5-4 10-1m13 0q4-3 9 0m-23 23q6 5 12 0" fill="none" stroke="#482739" stroke-width="2" stroke-linecap="round"/>
+<g fill="#172035"><circle cx="114" cy="87" r="2.4"/><circle cx="135" cy="87" r="2.4"/></g>
+<path d="M78 86C71 24 145 21 154 76" fill="none" stroke="#a59aff" stroke-width="5"/>
+<rect x="72" y="76" width="19" height="30" rx="9" fill="#877ae5"/><circle cx="82" cy="91" r="6" fill="#cfc7ff"/>
+<path d="M89 146L80 176H131" fill="none" stroke="#c83c47" stroke-width="5"/>
+<path d="M99 178H250V186H99Z" fill="#8192b0"/>
+<path d="M133 179L149 117Q150 113 156 113H260Q267 113 265 120L250 179Z" fill="#394e6d" stroke="#8ba3bd"/>
+<path d="M191 141l-8 6 6 6m16-12 8 6-10 6m-3-16-6 20" stroke="#64efd0" stroke-width="3" fill="none"/>
+<path d="M19 186H290" stroke="#7d92b3" stroke-width="3"/>
+<path d="M39 161Q10 147 21 129Q36 135 39 161Q36 128 52 120Q59 142 39 161" fill="#53dfc0"/>
+<path d="M24 159H53L49 185H28Z" fill="#b1a3ff"/>
+<path d="M32 67l8-18 8 18-8 18Z" fill="#ffba71"/></svg>
