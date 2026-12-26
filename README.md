@@ -2,9 +2,9 @@
 
 <p align="center">Associate Software Engineer at Oracle &nbsp; · &nbsp; Bengaluru, India</p>
 
-<p align="center"><img src="./assets/activity.svg" alt="43 contributions, 1-day current streak, 4-day best streak over the past year" width="49%"> <img src="./assets/languages.svg" alt="13 original public repos by primary language. Jupyter Notebook 2, CSS 2, Python 1, HTML 1, C 1, Other 6" width="49%"></p>
+<p align="center"><img src="./assets/activity.svg" alt="141 Total Contributions from 31 Jul 2022 through 26 Dec 2026" width="49%"> <img src="./assets/languages.svg" alt="13 original public repos by primary language. Jupyter Notebook 2, CSS 2, Python 1, HTML 1, C 1, Other 6" width="49%"></p>
 
-<p align="center"><sub><a href="https://github.com/ganavi133">GitHub snapshot</a> · 26 Dec 2026 · Past year of activity · Original public repositories with a detected language</sub></p>
+<p align="center"><sub><a href="https://github.com/ganavi133">GitHub snapshot</a> · 26 Dec 2026 · All-time contributions · Original public repositories with a detected language</sub></p>
 
 <p align="center"><a href="https://ganavi-r.gr-portfolio.workers.dev/"><img src="./assets/portfolio.svg" alt="Visit My Portfolio" width="214"></a></p>
 
